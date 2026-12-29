@@ -15,7 +15,7 @@ pub struct KeyPair {
 
 impl SigningEngine {
     pub fn generate_keypair() -> KeyPair {
-        let mut rng = rand::thread_rng();
+        let mut rng = rand::rng();
         let signing_key = SigningKey::generate(&mut rng);
         let verifying_key: VerifyingKey = signing_key.verifying_key();
         KeyPair {

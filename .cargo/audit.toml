@@ -1,0 +1,5 @@
+[advisories]
+# RUSTSEC-2026-0543: chrono is unmaintained and no fixed upgrade exists.
+# Usage is limited to UTC timestamps/RFC3339; revisit if a maintained
+# replacement migration is scheduled. Narrow ignore for this advisory only.
+ignore = ["RUSTSEC-2026-0543"]
