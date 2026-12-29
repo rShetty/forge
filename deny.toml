@@ -1,6 +1,10 @@
 [advisories]
 version = 2
-ignore = []
+ignore = [
+  # RUSTSEC-2026-0543: chrono unmaintained, no fixed upgrade available.
+  # Limited to UTC timestamps/RFC3339; narrow ignore, revisit on migration.
+  { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained, no fixed upgrade; limited UTC/RFC3339 use" },
+]
 
 [licenses]
 version = 2
